@@ -7797,7 +7797,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 12797,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.045
+            "global_multiplier": -0.15
         }
     },
     {
@@ -7807,7 +7807,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 12798,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.04
+            "global_multiplier": -0.14
         }
     },
     {
@@ -7817,7 +7817,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 12802,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.05
+            "global_multiplier": -0.2
         }
     },
     {
@@ -7827,7 +7827,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 12803,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.08
+            "global_multiplier": -0.23
         }
     },
     {
@@ -7837,7 +7837,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 12807,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.1
+            "global_multiplier": -0.2
         }
     },
     {
@@ -7847,7 +7847,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 12808,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.092
+            "global_multiplier": -0.192
         }
     },
     {
@@ -7867,7 +7867,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 12814,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.1
+            "global_multiplier": -0.2
         }
     },
     {
@@ -7887,7 +7887,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 12815,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.115
+            "global_multiplier": -0.215
         }
     },
     {
@@ -7907,7 +7907,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 12819,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.025
+            "global_multiplier": 0.07
         }
     },
     {
@@ -9187,7 +9187,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13411,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.03
+            "global_multiplier": 0.04
         }
     },
     {
@@ -9397,7 +9397,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13495,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.0095
+            "global_multiplier": 0.05
         }
     },
     {
@@ -9407,7 +9407,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13502,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.05
+            "global_multiplier": -0.06
         }
     },
     {
@@ -9417,7 +9417,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13503,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.06
+            "global_multiplier": -0.07
         }
     },
     {
@@ -9427,7 +9427,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13508,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.0055
+            "global_multiplier": 0.05
         }
     },
     {
@@ -9477,7 +9477,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13561,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.01
+            "global_multiplier": -0.03
         }
     },
     {
@@ -9487,7 +9487,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13565,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.02
+            "global_multiplier": -0.045
         }
     },
     {
@@ -9567,7 +9567,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13598,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.0185
+            "global_multiplier": 0.04
         }
     },
     {
@@ -9577,7 +9577,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13598,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": -0.0085
+            "global_multiplier": -0.01
         }
     },
     {
@@ -9787,7 +9787,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13664,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": -0.067
+            "global_multiplier": -0.05
         }
     },
     {
@@ -9807,7 +9807,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13676,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.006
+            "global_multiplier": -0.01
         }
     },
     {
@@ -9817,7 +9817,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13676,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": -0.01
+            "global_multiplier": -0.02
         }
     },
     {
@@ -9847,7 +9847,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13684,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.01
+            "global_multiplier": 0.02
         }
     },
     {
@@ -9867,7 +9867,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13690,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.3
+            "global_multiplier": 0.07
         }
     },
     {
@@ -9887,7 +9887,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13695,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.35
+            "global_multiplier": 0.075
         }
     },
     {
@@ -9907,7 +9907,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13701,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.3
+            "global_multiplier": 0.06
         }
     },
     {
@@ -9937,7 +9937,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13707,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.35
+            "global_multiplier": 0.08
         }
     },
     {
@@ -9957,7 +9957,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13715,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.004
+            "global_multiplier": 0.02
         }
     },
     {
@@ -9967,7 +9967,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13715,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.008
+            "global_multiplier": -0.05
         }
     },
     {
@@ -9977,7 +9977,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13720,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.004
+            "global_multiplier": -0.02
         }
     },
     {
@@ -9987,7 +9987,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13720,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.004
+            "global_multiplier": -0.03
         }
     },
     {
@@ -9997,7 +9997,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13725,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.009
+            "global_multiplier": -0.01
         }
     },
     {
@@ -10187,7 +10187,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 3493,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.01
+            "global_multiplier": -0.08
         }
     },
     {
@@ -10527,7 +10527,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13904,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.08
+            "global_multiplier": -0.23
         }
     },
     {
@@ -10567,7 +10567,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13913,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.04
+            "global_multiplier": 0.05
         }
     },
     {
@@ -10587,7 +10587,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13920,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": -0.15
+            "global_multiplier": -0.06
         }
     },
     {
@@ -10602,22 +10602,12 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 13934,
-        "fields": {
-            "answer": 13932,
-            "candidate": 12543,
-            "affected_candidate": 12543,
-            "global_multiplier": -0.005
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
         "pk": 13935,
         "fields": {
             "answer": 13932,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": -0.1
+            "global_multiplier": -0.07
         }
     },
     {
@@ -10627,7 +10617,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13932,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.008
+            "global_multiplier": 0.03
         }
     },
     {
@@ -10637,7 +10627,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13940,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": -0.025
+            "global_multiplier": -0.04
         }
     },
     {
@@ -10767,7 +10757,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13992,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.015
+            "global_multiplier": 0.02
         }
     },
     {
@@ -10797,7 +10787,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13996,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": 0.045
+            "global_multiplier": 0.03
         }
     },
     {
@@ -10807,7 +10797,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14000,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.004
+            "global_multiplier": -0.01
         }
     },
     {
@@ -10816,8 +10806,8 @@ campaignTrail_temp.answer_score_global_json = [
         "fields": {
             "answer": 14000,
             "candidate": 12543,
-            "affected_candidate": 12565,
-            "global_multiplier": 0.008
+            "affected_candidate": 12587,
+            "global_multiplier": 0.02
         }
     },
     {
@@ -10837,7 +10827,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14006,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.0075
+            "global_multiplier": 0.03
         }
     },
     {
@@ -10847,7 +10837,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14006,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": -0.0045
+            "global_multiplier": -0.02
         }
     },
     {
@@ -10857,7 +10847,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14013,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.0035
+            "global_multiplier": 0.02
         }
     },
     {
@@ -10867,7 +10857,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14013,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": 0.0055
+            "global_multiplier": 0.035
         }
     },
     {
@@ -10877,7 +10867,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14018,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.02
+            "global_multiplier": -0.03
         }
     },
     {
@@ -10887,7 +10877,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14018,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": 0.01
+            "global_multiplier": 0.02
         }
     },
     {
@@ -10897,7 +10887,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14018,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.008
+            "global_multiplier": 0.02
         }
     },
     {
@@ -10907,7 +10897,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14025,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.02
+            "global_multiplier": -0.03
         }
     },
     {
@@ -10927,7 +10917,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14032,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.04
+            "global_multiplier": -0.1
         }
     },
     {
@@ -10937,7 +10927,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14033,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.03
+            "global_multiplier": -0.09
         }
     },
     {
@@ -10967,7 +10957,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14034,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.045
+            "global_multiplier": -0.12
         }
     },
     {
@@ -11307,7 +11297,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 12813,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.14
+            "global_multiplier": -0.24
         }
     },
     {
@@ -11617,7 +11607,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14209,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.02
+            "global_multiplier": 0.04
         }
     },
     {
@@ -11637,7 +11627,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14209,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.008
+            "global_multiplier": -0.01
         }
     },
     {
@@ -11657,7 +11647,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14216,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": 0.01
+            "global_multiplier": 0.02
         }
     },
     {
@@ -11667,7 +11657,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14216,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.005
+            "global_multiplier": -0.01
         }
     },
     {
@@ -11677,7 +11667,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14223,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.003
+            "global_multiplier": 0.01
         }
     },
     {
@@ -11687,7 +11677,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14223,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": 0.008
+            "global_multiplier": 0.01
         }
     },
     {
@@ -11867,7 +11857,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14290,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.07
+            "global_multiplier": 0.09
         }
     },
     {
@@ -11907,7 +11897,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14392,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.05
+            "global_multiplier": -0.2
         }
     },
     {
@@ -11937,7 +11927,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14402,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.02
+            "global_multiplier": 0.03
         }
     },
     {
@@ -11947,7 +11937,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14403,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.018
+            "global_multiplier": 0.025
         }
     },
     {
@@ -11977,7 +11967,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14405,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.02
+            "global_multiplier": 0.03
         }
     },
     {
@@ -11987,7 +11977,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14405,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.01
+            "global_multiplier": -0.04
         }
     },
     {
@@ -11997,7 +11987,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14402,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.005
+            "global_multiplier": -0.03
         }
     },
     {
@@ -12007,7 +11997,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14403,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.005
+            "global_multiplier": -0.03
         }
     },
     {
@@ -12017,7 +12007,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14404,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.005
+            "global_multiplier": -0.03
         }
     },
     {
@@ -12327,7 +12317,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14304,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": -0.01
+            "global_multiplier": -0.03
         }
     },
     {
@@ -12337,7 +12327,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14304,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.015
+            "global_multiplier": 0.02
         }
     },
     {
@@ -12347,7 +12337,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14303,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": -0.02
+            "global_multiplier": -0.04
         }
     },
     {
@@ -12357,7 +12347,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14302,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": 0.01
+            "global_multiplier": 0.035
         }
     },
     {
@@ -12367,7 +12357,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14313,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.0225
+            "global_multiplier": -0.04
         }
     },
     {
@@ -12377,7 +12367,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14313,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": 0.009
+            "global_multiplier": 0.02
         }
     },
     {
@@ -12387,7 +12377,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14314,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.004
+            "global_multiplier": -0.01
         }
     },
     {
@@ -12397,7 +12387,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14314,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": 0.018
+            "global_multiplier": 0.035
         }
     },
     {
@@ -12407,7 +12397,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14314,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.01
+            "global_multiplier": 0.03
         }
     },
     {
@@ -12417,7 +12407,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14316,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.01
+            "global_multiplier": 0.02
         }
     },
     {
@@ -12437,7 +12427,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14315,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": 0.0125
+            "global_multiplier": 0.02667
         }
     },
     {
@@ -12447,7 +12437,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14328,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.01
+            "global_multiplier": 0.02
         }
     },
     {
@@ -12467,7 +12457,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14326,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": 0.0125
+            "global_multiplier": 0.02667
         }
     },
     {
@@ -12477,7 +12467,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14324,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.004
+            "global_multiplier": -0.01
         }
     },
     {
@@ -12487,7 +12477,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14324,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": 0.018
+            "global_multiplier": 0.035
         }
     },
     {
@@ -12497,7 +12487,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14324,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.01
+            "global_multiplier": 0.03
         }
     },
     {
@@ -12507,7 +12497,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14322,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.025
+            "global_multiplier": 0.05
         }
     },
     {
@@ -12517,7 +12507,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14322,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": -0.008
+            "global_multiplier": -0.02
         }
     },
     {
@@ -12527,7 +12517,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14348,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.008
+            "global_multiplier": 0.03
         }
     },
     {
@@ -12537,7 +12527,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14348,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": -0.004
+            "global_multiplier": -0.02
         }
     },
     {
@@ -12547,7 +12537,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14348,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.03
+            "global_multiplier": 0.05
         }
     },
     {
@@ -12557,7 +12547,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14350,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.01
+            "global_multiplier": -0.03
         }
     },
     {
@@ -12567,7 +12557,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14350,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": 0.02
+            "global_multiplier": 0.03
         }
     },
     {
@@ -12587,7 +12577,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14349,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": -0.008
+            "global_multiplier": -0.03
         }
     },
     {
@@ -12597,7 +12587,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14351,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.004
+            "global_multiplier": -0.01
         }
     },
     {
@@ -12607,7 +12597,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14332,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.012
+            "global_multiplier": -0.03
         }
     },
     {
@@ -12627,7 +12617,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14333,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.003
+            "global_multiplier": 0.01
         }
     },
     {
@@ -12647,7 +12637,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14334,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.0135
+            "global_multiplier": 0.035
         }
     },
     {
@@ -12667,7 +12657,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14335,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.003
+            "global_multiplier": 0.02
         }
     },
     {
@@ -12717,7 +12707,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14602,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.003
+            "global_multiplier": -0.05
         }
     },
     {
@@ -12737,7 +12727,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14608,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": 0.005
+            "global_multiplier": 0.02
         }
     },
     {
@@ -12747,7 +12737,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14613,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.01
+            "global_multiplier": 0.04
         }
     },
     {
@@ -12757,7 +12747,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14613,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.004
+            "global_multiplier": -0.02
         }
     },
     {
@@ -12767,7 +12757,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14619,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": 0.02
+            "global_multiplier": 0.03
         }
     },
     {
@@ -12837,7 +12827,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14646,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.0125
+            "global_multiplier": 0.025
         }
     },
     {
@@ -12847,7 +12837,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14646,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": -0.02
+            "global_multiplier": -0.03
         }
     },
     {
@@ -12857,7 +12847,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14646,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.004
+            "global_multiplier": -0.01
         }
     },
     {
@@ -12877,7 +12867,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14647,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": -0.005
+            "global_multiplier": -0.01
         }
     },
     {
@@ -12887,7 +12877,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14647,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.004
+            "global_multiplier": -0.01
         }
     },
     {
@@ -12897,7 +12887,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14648,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.01
+            "global_multiplier": 0.008
         }
     },
     {
@@ -12907,7 +12897,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14648,
             "candidate": 12543,
             "affected_candidate": 12565,
-            "global_multiplier": 0.008
+            "global_multiplier": 0.03
         }
     },
     {
@@ -12917,7 +12907,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14648,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.004
+            "global_multiplier": -0.01
         }
     },
     {
@@ -13037,7 +13027,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14693,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.01
+            "global_multiplier": 0.05
         }
     },
     {
@@ -13047,7 +13037,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14692,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.02
+            "global_multiplier": 0.055
         }
     },
     {
@@ -13057,7 +13047,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14699,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.004
+            "global_multiplier": 0.04
         }
     },
     {
@@ -13067,7 +13057,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14702,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.01
+            "global_multiplier": 0.03
         }
     },
     {
@@ -13437,7 +13427,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14795,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.05
+            "global_multiplier": -0.06
         }
     },
     {
@@ -13447,7 +13437,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14798,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.06
+            "global_multiplier": -0.07
         }
     },
     {
@@ -13457,7 +13447,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14801,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.0355
+            "global_multiplier": -0.05
         }
     },
     {
@@ -13817,7 +13807,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14900,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.13
+            "global_multiplier": -0.23
         }
     },
     {
@@ -14037,7 +14027,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14953,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.055
+            "global_multiplier": -0.15
         }
     },
     {
@@ -14127,7 +14117,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14980,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.02
+            "global_multiplier": 0.025
         }
     },
     {
@@ -14147,7 +14137,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14988,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.0185
+            "global_multiplier": 0.07
         }
     },
     {
@@ -14167,7 +14157,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14993,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.0025
+            "global_multiplier": -0.01
         }
     },
     {
@@ -14187,7 +14177,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14998,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.018
+            "global_multiplier": 0.08
         }
     },
     {
@@ -14197,7 +14187,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15003,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.0185
+            "global_multiplier": 0.055
         }
     },
     {
@@ -14217,7 +14207,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15008,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": -0.0025
+            "global_multiplier": -0.01
         }
     },
     {
@@ -14237,7 +14227,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15013,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.016
+            "global_multiplier": 0.06
         }
     },
     {
@@ -14247,7 +14237,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14998,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.007
+            "global_multiplier": 0.015
         }
     },
     {
@@ -14487,7 +14477,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15086,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.01
+            "global_multiplier": -0.09
         }
     },
     {
@@ -14507,7 +14497,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15087,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.01
+            "global_multiplier": -0.11
         }
     },
     {
@@ -14527,7 +14517,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15088,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.005
+            "global_multiplier": -0.105
         }
     },
     {
@@ -14547,7 +14537,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15089,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.02
+            "global_multiplier": -0.12
         }
     },
     {
@@ -14907,7 +14897,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15206,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.04
+            "global_multiplier": -0.1
         }
     },
     {
@@ -14917,7 +14907,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15206,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.02
+            "global_multiplier": 0.03
         }
     },
     {
@@ -16697,7 +16687,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15724,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.01
+            "global_multiplier": 0.04
         }
     },
     {
@@ -16717,7 +16707,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15729,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.01
+            "global_multiplier": -0.02
         }
     },
     {
@@ -16737,7 +16727,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15734,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.0066
+            "global_multiplier": -0.008
         }
     },
     {
@@ -16877,7 +16867,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15773,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.008
+            "global_multiplier": 0.01
         }
     },
     {
@@ -16907,7 +16897,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15783,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": -0.009
+            "global_multiplier": -0.02
         }
     },
     {
@@ -16937,7 +16927,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15789,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.0085
+            "global_multiplier": 0.02
         }
     },
     {
@@ -16967,7 +16957,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15795,
             "candidate": 12543,
             "affected_candidate": 12543,
-            "global_multiplier": 0.01
+            "global_multiplier": 0.03
         }
     },
     {
@@ -17057,7 +17047,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 14980,
             "candidate": 12543,
             "affected_candidate": 12587,
-            "global_multiplier": 0.035
+            "global_multiplier": 0.07
         }
     },
     {
@@ -17148,6 +17138,56 @@ campaignTrail_temp.answer_score_global_json = [
             "candidate": 12543,
             "affected_candidate": 12587,
             "global_multiplier": -0.02
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 15826,
+        "fields": {
+            "answer": 15734,
+            "candidate": 12543,
+            "affected_candidate": 12587,
+            "global_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 15827,
+        "fields": {
+            "answer": 14316,
+            "candidate": 12543,
+            "affected_candidate": 12587,
+            "global_multiplier": -0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 15828,
+        "fields": {
+            "answer": 14328,
+            "candidate": 12543,
+            "affected_candidate": 12587,
+            "global_multiplier": -0.04
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 15829,
+        "fields": {
+            "answer": 14335,
+            "candidate": 12543,
+            "affected_candidate": 12587,
+            "global_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 15830,
+        "fields": {
+            "answer": 13996,
+            "candidate": 12543,
+            "affected_candidate": 12587,
+            "global_multiplier": 0.03
         }
     }
 ];
@@ -24202,7 +24242,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13676,
             "candidate": 12543,
-            "answer_feedback": "Public opinion is rather split on this issue. This focus has certainly turned heads, but when the majority of Brits have become suspicious of immigration to some degree, both of your sparring seem to only really benefit Howard."
+            "answer_feedback": "Public opinion is rather split on this issue. This focus has certainly turned heads. Although the majority of Brits have become suspicious of immigration to some degree, both of your sparring seems to give you the edge whenever he is forced to accept immigration as a fact of the UK to the ire of the Tory base."
         }
     },
     {
@@ -27127,6 +27167,7 @@ campaignTrail_temp.candidate_image_url = "https://imgur.com/RzlDlUU.png";
 campaignTrail_temp.running_mate_image_url = "https://imgur.com/QZ4aC8T.png";
 campaignTrail_temp.candidate_last_name = "<small>Prime Minister</small>";
 campaignTrail_temp.running_mate_last_name = "Blair";
+
 
 
 campaignTrail_temp.jet_data = [{
@@ -30563,7 +30604,6 @@ if (used != true) {
 }
 
 
-// Howard First Slides
 else if (quickstats[0] >= 324 && aa[0].candidate == 12565) {
 e.pages.push(`
 <h3 style='text-align: center;'>As Big Ben strikes 10, we can predict that the Conservatives have won the election, in a definitive repudiation of Tony Blair’s government.</h3>
@@ -30664,6 +30704,52 @@ You sure as hell are going to need it.
 </div>
 `)
 e.executable.push([0, (() => {e.image = e.image = "https://imgur.com/lEhHSIt.gif"})])
+}
+
+else if (aa[0].candidate == 12587) {
+e.pages.push(`
+<div class="ending-slide tv-fade first-page-style" style="background-color: #fff; color: #000; padding: 16px; max-width: 960px; margin: 0 auto; border: 1px solid #a2a9b1;">
+<h3 style='text-align: center;'>As Big Ben strikes 10, we can predict a hung Parliament for Britain, with the Liberal Democrats as the largest party.</h3>
+<i>David Dimbleby’s voice rings out across the Party headquarters</i>. An bewildered state of apoplexia besets the Party faithful, who are not already hanging their heads in utter embarrassment. The same thing is on everyone’s mind:
+<br><br>
+What happens now?
+<br><br>
+You yourself are watching the returns roll in on the BBC’s outside floor map, surrounded by chipper, tired students stocking up on yellow highlighters. You cannot fathom it, a sea of red being washed away like sand by a tide of orange. The blotches of Democrat orange sprawl outwards like a plague, contaminating and killing (politically) Labour MPs as red constituencies flash ‘LD GAIN’ instead of going to the traditional holders of the Tories. It is not just Labour on the chopping block, the Conservative MPs teetering on marginal seats are swept under, as all of Southern England is speckled by the pimples popping the two-party system away.
+<br><br>
+The pundits and stars on the BBC were not comforting in the slightest. Paxman, Marr, and Dimbleby all chatter about the “significance this poses to the dominance of the major parties”, the salt only gets rubbed in the red wound more whenever they interview dejected Labour supporters who still believed in the project. Those who still believed in <i>you</i>.
+<br><br>
+And all this time, you thought this election would vindicate your vision for forever more.
+<br><br>
+Your mind declines to a spiralling cascade of possibilities that never were, and decisions that were never taken. Every mistake you made, every decision that spurred on those damn protests, every attack that you let run amuck in the media. Where was the election-winning machine Tony Blair? Why didn’t his heart beat with middle Britain this time around? How did he let <i>the Liberal Democrats</i> of all parties snatch the rug from right under him? Those are the headlines that will be etched into the papers in the following days — hell, even hours. Your neck feels as if it’s being hung by a coarse noose of electoral humiliation. You run through all of the possible scenarios of the next Labour government. Anything, damnit…
+<br><br>
+…A Labour-Liberal coalition was arithmetically sensible, but unfeasible with how seething the Liberal Democratic MPs are to you…
+<br><br>
+…A coalition with any of the devolved parties – or hell all of them – was not a route. The MPs gained would be too bloody small…
+<br><br>
+…Nearly a century ago, a parliamentary coalition of individual MPs was tried even when the PM resigned as party leader…
+<br><br>
+…When he reached that point of arguing, he knew to throw in the towel and hang up his hat.
+<br><br>
+It is not long before you recline yourself to the backroom, the flashing lights replaced by a frigid, unfeeling, subdued darkness. It isn’t long, however, before a nasal tune rings from your mobile phone. Jolted to your senses, you hastily unfold it, the tactile button is pressed, and a familiar voice you hear on the other end.
+<br><br>
+“Hey Tony, this has really gone balls up, hasn’t it.” His voice sounds defeated.
+<br><br>
+“No, no it hasn't exactly gone our way,” you tighten the grip on your phone – although conscious to not snap it in two beneath your disconcertment, “The bloody Lib Dems have gone in and swept us from behind.”
+<br><br>
+“Yeah, fucking hell I don’t see how you can recover from this.”
+<br><br>
+You can nigh feel Alastair Campbell rubbing his eyes under his thickset eyebrows.
+<br><br>
+“By the way, Alastair, I hope you’ve been feeling alright. That whole thing whilst you were in government, it was a lot and-”
+<br><br>
+“It’s alright, Tony. I’m doin’ okay. We’re just going to have to prepare for the worst and get ready for Opposition.” The ex-journalist replies.
+<br><br>
+You both exchange your memorised closing platitudes, and with a sigh, close your phone and withdraw it back within your pocket – pondering some upcoming grueling negotiations you may imminently be embroiled in. The room feels darker than ever before.
+<br><br>
+In spite of every bludgeoning you endured, every decision you agonised on, the transformative “Third Way” agenda you set out, the British people threw it to the ground. And whatever you do post-politics, I wish it will bring more happiness than all of this has.
+</div>
+`)
+e.executable.push([0, (() => {e.image = e.image = "https://imgur.com/8XxAxzg.jpg"})])
 }
 
 else if (aa[0].candidate == 12543) {
@@ -31143,6 +31229,45 @@ But whatever the consequences of this might be, one thing that is undeniable is 
 e.executable.push([1, (() => {e.image = e.image = "https://imgur.com/1H1566f.jpg"})])
 }
 
+else if (aa[0].candidate == 12587) {
+e.pages.push(`
+<h3 style='text-align: center;'>Wikipedia, the free encyclopedia | <i>2010</i></h3>
+<div class="ending-slide tv-fade wiki-style" style="background-color: #fff; color: #202122; padding: 16px; max-width: 800px; margin: 0 auto; border: 1px solid #a2a9b1;">
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-family: 'Linux Libertine', Georgia, serif;">
+<div style="display: flex; align-items: center;">
+<img src="https://pngimg.com/uploads/wikipedia/wikipedia_PNG40.png" alt="Wikipedia logo" style="height: 40px; margin-right: 12px;">
+        <div style="font-size: 12px; color: #555;">
+          <span style="margin-right: 8px;"><strong>Read</strong></span>
+          <span style="margin-right: 8px;">Edit</span>
+          <span style="margin-right: 8px;">View history</span>
+          <span style="margin-right: 8px;">Tools</span>
+         </div>
+</div>
+    <div style="font-size: 12px; color: #555;">
+      <span style="margin-right: 8px;">Add languages</span>
+      <span style="margin-right: 8px;">Create account</span>
+      <span>Log in</span>
+    </div>
+</div>
+<p>
+<b style="font-size: 1.2em;">2005 Labour Party Leadership Election</b>
+<img src="https://imgur.com/EjthOZL.jpg" alt="2005 Labour Leadership Election" style="height: 600px; margin-right: 40 px;">
+<br>
+The <b>2005 Labour Party leadership election</b> was triggered on 21 June 2005 by incumbent leader <a href="#" style="color:#3366cc;">Tony Blair</a>'s announcement that he would resign as leader on 5 May after <a href="#" style="color:#3366cc;">the 2005 general election.</a> At the same time that Blair resigned, <a href="#" style="color:#3366cc;">John Prescott</a> resigned as <a href="#" style="color:#3366cc;">Deputy Leader</a>, triggering <a href="#" style="color:#3366cc;">a concurrent election for the deputy leadership.</a><sup><a href="#" style="color:#3366cc;">[1]</a><a href="#" style="color:#3366cc;">[2]</a></sup>
+<br><br>
+Informal campaigning had been ongoing ever since Blair announced in 2004 that he would not be fighting a fourth general election as leader. After the Labour Party lost to the Liberal Democrats in the 2005 election, Blair was pressured to resign to make way for a new leader to turn the party around.<sup><a href="#" style="color:#3366cc;">[3]</a></sup> Labour’s <a href="#" style="color:#3366cc;">National Executive Committee</a> (NEC) met on 24 June 2005 to decide a timetable.<sup><a href="#" style="color:#3366cc;">[4]</a><a href="#" style="color:#3366cc;">[5]</a></sup> Nominations opened on 25 June and closed at 12:30 UTC+1 on 28 June 2005.
+<br><br>
+Blair said that he wished for <a href="#" style="color:#3366cc;">Gordon Brown</a> to succeed him, and that Brown “would make an excellent party leader”. When nominations for the leadership elections opened, Blair was one of those nominating Brown.<sup><a href="#" style="color:#3366cc;">[6]</a></sup> Initially, most observers considered Brown the favourite to succeed Blair; <a href="#" style="color:#3366cc;">John McDonnell</a>, his first challenger, failed to secure enough nominations in order to get on the ballot, and conceded defeat thereafter.<sup><a href="#" style="color:#3366cc;">[7]</a></sup> However, <a href="#" style="color:#3366cc;">David Miliband</a> decided to also challenge Brown. To the surprise of observers, Miliband secured more than enough nominations to get on the ballot. Miliband received 46% of nominations to Brown’s 45%, and McDonnell’s 9%, meaning it was mathematically impossible for anyone else to be nominated. After a campaign focused on the future of the party after their defeat, Brown’s chances of securing the leadership looked increasingly tenuous.<sup><a href="#" style="color:#3366cc;">[8]</a></sup>
+<br><br>
+The election process concluded with Miliband pulling a major upset against Brown and being declared leader at a special conference on 5 August 2005. On 8 August, Blair resigned as <a href="#" style="color:#3366cc;">Party Leader</a> and was succeeded by Miliband.<sup><a href="#" style="color:#3366cc;">[9]</a></sup>
+<br><br>
+This was the first leadership election of the Labour Party where Labour Party members could directly elect a new party leader.
+</p>
+</div>
+`)
+e.executable.push([1, (() => {e.image = e.image = "https://imgur.com/WGT6vyV.jpg"})])
+}
+
 
 // THIRD SLIDES
 if (iraq == 1 && e.player_answers.includes(12814) || e.player_answers.includes(14584) && e.player_answers.includes(12819)) {
@@ -31372,7 +31497,7 @@ e.pages.push(`
 <select name="2010 UK" id="2010"><option value="0">2010 UK</option></select>
 <br><br>
 <div style="background-color: #ffffff;">
-<img src = https://imgur.com/pG6ZWzH.png>
+<img src = "https://imgur.com/pG6ZWzH.png">
 <br><br>
 New Labour has been in government for over a decade. In that time, Britain has seen the Iraq War, Tony Blair's resignation, and now the worst recession in 70 years.
 <br><br>
@@ -31400,7 +31525,7 @@ e.pages.push(`
 <select name="2005" id="2005"><option value="0">2005</option></select>
 <br><br>
 <div style="background-color: #ffffff;">
-<img src = https://imgur.com/z9KRAk2.png>
+<img src = "https://imgur.com/z9KRAk2.png">
 <br><br>
 Heading into the 2005 election, the campaign will be fiercely debated on the fate of the UK in the European Union. The economy is running smoothly, but crime, healthcare, and immigration will still be hotly discussed on the trail.
 <br><br>
@@ -31427,7 +31552,7 @@ e.pages.push(`
 <select name="2005" id="2005"><option value="0">2005</option></select>
 <br><br>
 <div style="background-color: #ffffff;">
-<img src = https://imgur.com/BpmRe6y.png>
+<img src = "https://imgur.com/BpmRe6y.png">
 <br><br>
 Heading into the 2005 election, the campaign will be fiercely debated on the fate of the UK in the European Union. The economy is running smoothly, but crime, healthcare, and immigration will still be hotly discussed on the trail.
 <br><br>
@@ -31454,7 +31579,7 @@ e.pages.push(`
 <select name="2005" id="2005"><option value="0">2005</option></select>
 <br><br>
 <div style="background-color: #ffffff;">
-<img src = https://imgur.com/6WEgSOX.png>
+<img src = "https://imgur.com/6WEgSOX.png">
 <br><br>
 Heading into the 2005 election, the campaign will be fiercely debated on the fate of the UK in the European Union. The economy is running smoothly, but crime, healthcare, and immigration will still be hotly discussed on the trail.
 <br><br>
@@ -31481,7 +31606,7 @@ e.pages.push(`
 <select name="2005" id="2005"><option value="0">2005</option></select>
 <br><br>
 <div style="background-color: #ffffff;">
-<img src = https://imgur.com/Tx0qRcH.png>
+<img src = "https://imgur.com/Tx0qRcH.png">
 <br><br>
 Heading into the 2005 election, the campaign will be fiercely debated on the fate of the UK in the European Union. The economy is running smoothly, but crime, healthcare, and immigration will still be hotly discussed on the trail.
 <br><br>
@@ -31508,7 +31633,7 @@ e.pages.push(`
 <select name="2005" id="2005"><option value="0">2005</option></select>
 <br><br>
 <div style="background-color: #ffffff;">
-<img src = https://imgur.com/Sb2rzJ4.png>
+<img src = "https://imgur.com/Sb2rzJ4.png">
 <br><br>
 Heading into the 2005 election, the campaign is being fought in the backdrop of the controversial Iraq War. The economy is running smoothly, but crime, healthcare, and immigration will still be hotly discussed on the trail.
 <br><br>
@@ -31536,12 +31661,41 @@ e.pages.push(`
 <select name="2005" id="2005"><option value="0">2005</option></select>
 <br><br>
 <div style="background-color: #ffffff;">
-<img src = https://imgur.com/q2nEzkL.png>
+<img src = "https://imgur.com/q2nEzkL.png">
 <br><br>
 Heading into the 2005 election, the campaign is being fought in the backdrop of the controversial Iraq War. The economy is running smoothly, but crime, healthcare, and immigration will still be hotly discussed on the trail.
 <br><br>
 <li>Prime Minister Blair, entering the race down in the polls from 2001, must defend his record and keep the Tories down.</li>
 <li>Michael Howard, elected unopposed after Iain Duncan Smith’s fall, must strategically position himself to clinch victory.</li>
+</div>
+<br><br>
+<button>Continue</button>
+<br><br>
+This scenario was made by Sir Daniel Bryan MBE.
+</p>
+</div>
+</div>
+</div>
+`)
+e.executable.push([3, (() => {e.image = e.image = "https://imgur.com/WotSF9e.jpg"})])
+}
+
+else if (aa[0].candidate == 12587) {     
+e.pages.push(`
+<h3 style='text-align: center;'>Do you have what it takes to win a General Election?</h3>
+<div class="ending-slide tv-fade campaign-trail-style" style="background-color: #e8fbff; color: #202122; padding: 16px; max-width: 800px; margin: 0 auto; border: 1px solid #a2a9b1;">
+<p>
+<div style="background-color: #bfe6ff;">
+<select name="2005" id="2005"><option value="0">2005</option></select>
+<br><br>
+<div style="background-color: #ffffff;">
+<img src = "https://imgur.com/NiqiAwv.png">
+<br><br>
+Heading into the 2005 election, the campaign is being fought in the backdrop of the controversial Iraq War. The economy is running smoothly, but crime, healthcare, and immigration will still be hotly discussed on the trail.
+<br><br>
+<li>Prime Minister Blair, entering the race down in the polls from 2001, must defend his record and keep the Tories down.</li>
+<li>Michael Howard, elected after Iain Duncan Smith’s fall, must strategically position himself to clinch victory.</li>
+<li>Charles Kennedy hopes to end the two-party system and be the first liberal to lead the government in nearly a century.</li>
 </div>
 <br><br>
 <button>Continue</button>
