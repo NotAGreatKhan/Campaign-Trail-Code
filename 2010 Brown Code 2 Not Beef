@@ -74,18 +74,17 @@ ans = campaignTrail_temp.player_answers[campaignTrail_temp.player_answers.length
         campaignTrail_temp.running_mate_image_url = "https://imgur.com/6tjeQpZ.png"
         CampaignSign = "PMBrown"
         PM = "Brown"
-        document.getElementById("header").src = "____.jpg"  
-        document.body.background = "____.jpg"  
-        campaignTrail_temp.election_json[0].fields.advisor_url = "https://imgur.com/wM1tHiy.jpg";
-        Unity = 5
+        document.getElementById("header").src = "https://imgur.com/S6cPi8x.jpg" 
+        campaignTrail_temp.election_json[0].fields.advisor_url = "https://imgur.com/t0S09sS.jpg";
+        Unity = 6
         Frgn += 2
 
         campaignTrail_temp.running_mate_json = JSON.parse(`[{
               "model": "campaign_trail.running_mate",
               "pk": 1,
               "fields": {
-                  "candidate": ___,
-                  "running_mate": ___
+                  "candidate": 142,
+                  "running_mate": 15706
               }
         }]`);
             window.setTimeout(e.candidateSwitcher, 20)
