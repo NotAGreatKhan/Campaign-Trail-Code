@@ -1328,7 +1328,7 @@ ans = campaignTrail_temp.player_answers[campaignTrail_temp.player_answers.length
   }
 
 // Battered Michael Howard
-    if(e.player_answers.includes(12797)){
+    if(e.player_answers.includes(12797) && Ken == 0 && Porty == 0){
     campaignTrail_temp.questions_json[28] = {
     "model": "campaign_trail.question",
     "pk": 13689,
