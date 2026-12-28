@@ -1297,7 +1297,7 @@ const css = `
         }
 
     h3 {
-      font-size:1.17em!important;
+      font-size:1.07em!important;
     }
   
     label {
