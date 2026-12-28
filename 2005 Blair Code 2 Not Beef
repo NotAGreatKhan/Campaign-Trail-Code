@@ -2035,7 +2035,7 @@ ans = campaignTrail_temp.player_answers[campaignTrail_temp.player_answers.length
       }
     }
   }
-    if(ans == 12819 || ans == 13418){
+    if((ans == 12819 || ans == 13418) && iraq == 1){
     campaignTrail_temp.questions_json[30] = {
     "model": "campaign_trail.question",
     "pk": 12901,
