@@ -2263,12 +2263,20 @@ function setupMusicPlayer() {
       "https://audio.jukehost.co.uk/SQ9HYrmYdUCLfa2OGjAzAe19sMZqTrvf"
     );
 
+    const song7 = new Song(
+      "Part of the Queue",
+      "Oasis",
+      "https://i.imgur.com/dr6UDym.png",
+      "https://audio.jukehost.co.uk/01a182b5-add2-711a-94a1-874aef2b318a"
+    );
+
   playlist.addSong(song1);
   playlist.addSong(song2);
   playlist.addSong(song3);
   playlist.addSong(song4);
   playlist.addSong(song5);
   playlist.addSong(song6);
+  playlist.addSong(song7);
 
   const playerContainer = document.createElement("div");
   playerContainer.id = "player";
